@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Candidates</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+        }
+
+       .header {
+    background: #0b3c8c;
+    padding: 15px 25px;
+    color: white;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    position: relative; 
+}
+
+        .header-title {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #0b3c8c;
+        }
+
+        .btn, .btn-action {
+            padding: 10px 20px;
+            background: #0b3c8c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #0b3c8c;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        
+         .back_btn {
+    position: absolute; 
+    left: 25px;
+    padding: 8px 15px;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.header-title {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">
+    <a href="adminDashboard.html" class="back_btn">Back</a>
+    <div class="header-title">Manage Candidates</div>
+</div>
+
+    <div class="container">
+
+        
+        <a href="addCandidates.html" class="btn">+ Add New Candidate</a><br><br>
+
+        <h2>Candidate List</h2>
+
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Election</th>
+                <th>Actions</th>
+            </tr>
+
+            <tr>
+                <td>John Doe</td>
+                <td>Student Council 2025</td>
+                <td>
+                  
+                    <a href="editCandidates.html " class="btn-action">Edit</a>
+
+                    
+                    <a href="deleteCandidate?id=1" class="btn-action" 
+                       style="background: red;">Delete</a>
+                </td>
+            </tr>
+
+        </table>
+    </div>
+
+</body>
+</html>

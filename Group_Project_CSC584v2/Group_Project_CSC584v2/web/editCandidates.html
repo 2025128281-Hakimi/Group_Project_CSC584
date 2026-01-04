@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Candidate</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+        }
+
+        .header {
+            background: #0b3c8c;
+            padding: 15px 25px;
+            color: white;
+            text-align: center;
+        }
+
+        .header-title {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        label {
+            font-weight: bold;
+            color: #0b3c8c;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .btn {
+            background: #0b3c8c;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .btn:hover {
+            background: #093679;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 15px;
+            text-align: center;
+            text-decoration: none;
+            color: #0b3c8c;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="header-title">Edit Candidate</div>
+    </div>
+
+    <div class="form-container">
+        <form action="EditCandidateServlet" method="POST">
+
+            <!-- Hidden ID -->
+            <input type="hidden" name="candidateId" value="1">
+
+            <label>Candidate Name</label>
+            <input type="text" name="candidateName" value="John Doe" required>
+
+            <label>Programmes</label>
+            <select name="electionId" required>
+                <option value="1" selected>CDCS230</option>
+                <option value="2">CDCS254</option>
+            </select>
+
+            <label>Candidate Description</label>
+            <input type="text" name="description" value="Committed to transparency">
+
+            <button class="btn" type="submit">Save Changes</button>
+
+        </form>
+
+        <a href="manageCandidates.html" class="back-link">← Back to Manage Candidates</a>
+    </div>
+
+</body>
+</html>
